@@ -1,0 +1,15 @@
+.footer {
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+    padding: var(--space-8) var(--space-4);
+    text-align: center;
+    margin-top: auto;
+    background-color: var(--color-bg-base);
+    position: relative;
+    z-index: 10;
+}
+
+.footer p {
+    font-size: 0.875rem;
+    color: var(--color-text-light);
+    font-weight: 500;
+}
